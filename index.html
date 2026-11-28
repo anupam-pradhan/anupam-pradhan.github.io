@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Media Solution</title>
+  <meta name="description" content="Quick Media Solution makes small, useful Android apps: Dual Connection, Quietly, Grout Bhar Denge and SoundShare.">
+  <link rel="canonical" href="https://shakti-dham-nyas.me/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quick Media Solution">
+  <meta property="og:description" content="Small, useful Android apps that fix everyday phone annoyances.">
+  <meta property="og:url" content="https://shakti-dham-nyas.me/">
+  <meta property="og:image" content="https://shakti-dham-nyas.me/assets/icons/dualconnection.png">
+  <link rel="icon" href="assets/icons/dualconnection.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Quick Media Solution",
+    "url": "https://shakti-dham-nyas.me/",
+    "email": "quickmediasolution.app@gmail.com",
+    "address": {"@type": "PostalAddress", "addressCountry": "IN"}
+  }
+  </script>
+  <style>
+    :root {
+      --paper: #f4f6fb; --surface: #ffffff; --ink: #0e1726; --muted: #556072; --line: #dde3ee;
+      --blue: #2f6bff; --green: #12b886;
+      --display: "Barlow Semi Condensed", system-ui, sans-serif;
+      --body: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --paper: #0b111c; --surface: #131b29; --ink: #eef2f8; --muted: #9aa6b8; --line: #263043;
+      }
+    }
+    :root[data-theme="dark"] {
+      --paper: #0b111c; --surface: #131b29; --ink: #eef2f8; --muted: #9aa6b8; --line: #263043;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+    .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1rem; }
+
+    header { padding: 1.5rem 0; }
+    .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; width: fit-content; }
+    .mark { width: 2.4rem; height: 2.4rem; border-radius: .75rem; display: grid; place-items: center;
+            background: linear-gradient(135deg, var(--blue), var(--green)); color: #fff;
+            font: 600 1.1rem/1 var(--display); letter-spacing: .02em; }
+    .brand span { font: 600 1.25rem/1 var(--display); }
+
+    .hero { padding: 3.5rem 0 3rem; }
+    .hero h1 { font: 600 clamp(2.6rem, 1.6rem + 4.6vw, 5.2rem)/1 var(--display); letter-spacing: -.02em;
+               margin: 0; max-width: 15ch; }
+    .hero p { color: var(--muted); max-width: 38rem; margin: 1.25rem 0 0; font-size: 1.15rem; }
+
+    .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1rem; padding-bottom: 3.5rem; }
+    .app { background: var(--surface); border: 1px solid var(--line); border-radius: 1.5rem; padding: 1.5rem;
+           display: grid; grid-template-columns: auto 1fr; gap: 1.1rem; align-items: start; }
+    .app img { width: 4.5rem; height: 4.5rem; border-radius: 1.1rem; display: block;
+               box-shadow: 0 6px 18px rgba(14, 23, 38, .14); }
+    .app h2 { font: 600 1.45rem/1.15 var(--display); margin: .1rem 0 .35rem; }
+    .app p { margin: 0 0 .9rem; color: var(--muted); font-size: 1rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .5rem .9rem; align-items: center; font-size: .95rem; }
+    .play { display: inline-block; padding: .45rem .95rem; border-radius: 999px; background: var(--ink); color: var(--paper);
+            text-decoration: none; font-weight: 500; }
+    .soon { display: inline-block; padding: .45rem .95rem; border-radius: 999px; border: 1px solid var(--line);
+            color: var(--muted); }
+    .links a.quiet { color: var(--muted); }
+
+    .about { border-top: 1px solid var(--line); padding: 3rem 0; display: grid; gap: 2rem;
+             grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+    .about h3 { font: 600 1.3rem/1.2 var(--display); margin: 0 0 .5rem; }
+    .about p { margin: 0; color: var(--muted); }
+
+    footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: .95rem;
+             display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="Quick Media Solution home">
+      <span class="mark" aria-hidden="true">QM</span>
+      <span>Quick Media Solution</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 id="hero-title">Small apps that fix everyday phone annoyances.</h1>
+      <p>We make focused Android apps that do one job well: faster internet from the two connections
+      you already have, a phone that goes silent in one tap, and a few more. No accounts, no clutter.</p>
+    </section>
+
+    <section class="apps wrap" aria-label="Our apps">
+      <article class="app">
+        <img src="assets/icons/dualconnection.png" alt="" width="72" height="72">
+        <div>
+          <h2>Dual Connection: WiFi + Data</h2>
+          <p>Uses Wi-Fi and mobile data at the same time, so downloads are faster and you stay online
+          when one network drops.</p>
+          <div class="links">
+            <span class="soon">Coming soon to Google Play</span>
+            <a class="quiet" href="Dual-Connection/site/privacy.html">Privacy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="app">
+        <img src="assets/icons/quietly.png" alt="" width="72" height="72">
+        <div>
+          <h2>Quietly: Silent &amp; Vibrate Mode</h2>
+          <p>Switch between ring, vibrate and silent with one tap, a Quick Settings tile or a
+          home-screen widget.</p>
+          <div class="links">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.quickmediasolution.quietly">Get it on Google Play</a>
+            <a class="quiet" href="Quietly/privacy.html">Privacy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="app">
+        <img src="assets/icons/grout.png" alt="" width="72" height="72">
+        <div>
+          <h2>Grout Bhar Denge: Simulator</h2>
+          <p>A funny desi mistri game: fill the cracks between the tiles and clear the level. Works
+          offline too.</p>
+          <div class="links">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.groutbhardenge.grout_bhar_denge">Get it on Google Play</a>
+            <a class="quiet" href="Grout-Bhar-Denge/privacy.html">Privacy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="app">
+        <img src="assets/icons/soundshare.png" alt="" width="72" height="72">
+        <div>
+          <h2>SoundShare: Audio Sharing</h2>
+          <p>Share your phone's audio with other devices.</p>
+          <div class="links">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.soundshare.soundshare">Get it on Google Play</a>
+            <a class="quiet" href="https://sound-share-app.vercel.app/privacy_policy.html">Privacy</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="about wrap" aria-label="About us">
+      <div>
+        <h3>Built in India</h3>
+        <p>Quick Media Solution is an independent app studio. We design, build and support every app
+        ourselves.</p>
+      </div>
+      <div>
+        <h3>Private by default</h3>
+        <p>Our apps work without accounts. Each one has its own privacy policy that says exactly what
+        it does and does not collect.</p>
+      </div>
+      <div>
+        <h3>Talk to us</h3>
+        <p>Questions, ideas or a problem with one of our apps:
+        <a href="mailto:quickmediasolution.app@gmail.com">quickmediasolution.app@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Quick Media Solution</span>
+    <span><a href="mailto:quickmediasolution.app@gmail.com">quickmediasolution.app@gmail.com</a></span>
+  </footer>
+</body>
+</html>
